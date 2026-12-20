@@ -17,4 +17,4 @@ I like getting things to run in odd places: an overlay that sits on top of Word,
 
 I want to make a video game with other people. If you do art, sound, Unity or game design and want a project, write to me.
 
-**Reach me:** [rakimmalcolm06@gmail.com](mailto:rakimmalcolm06@gmail.com) · [my page](https://s-rakim.github.io/s-rakim/)
+**Reach me:** [rakimmalcolm06@gmail.com](mailto:rakimmalcolm06@gmail.com) · [my page](https://s-rakim.github.io/s-rakim/), which has a little snake game on a contribution graph if you're bored
