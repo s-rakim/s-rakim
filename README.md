@@ -1,5 +1,7 @@
 ### Hey, I'm Faith Hope
 
+<img src="snake.svg" alt="A green snake eating its way across a contribution graph" width="100%">
+
 Pre-dentistry student during the day. After dark I build software, mostly small tools that save me time and then turn out to be useful to other people too.
 
 I like getting things to run in odd places: an overlay that sits on top of Word, an ESP32 tucked inside a pair of glasses, a WhatsApp bot that does a shop's bookkeeping.
@@ -17,4 +19,4 @@ I like getting things to run in odd places: an overlay that sits on top of Word,
 
 I want to make a video game with other people. If you do art, sound, Unity or game design and want a project, write to me.
 
-**Reach me:** [rakimmalcolm06@gmail.com](mailto:rakimmalcolm06@gmail.com) · [my page](https://s-rakim.github.io/s-rakim/), which has a little snake game on a contribution graph if you're bored
+**Reach me:** [rakimmalcolm06@gmail.com](mailto:rakimmalcolm06@gmail.com) · [my page](https://s-rakim.github.io/s-rakim/), which has a snake game you can actually play
