@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faith Hope · s-rakim</title>
+<meta name="description" content="Pre-dentistry student by day, builds software and hardware by night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --day: #f4efe6;
+    --day-ink: #1f1b16;
+    --night: #12141c;
+    --night-ink: #e9e6df;
+    --muted-day: #6b6257;
+    --muted-night: #8f93a3;
+    --accent: #e8a33d;
+    --line-night: #262a37;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: Inter, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--night-ink);
+    background: var(--night);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  /* split hero */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 88vh;
+  }
+  .half { padding: 9vh 6vw 7vh; display: flex; flex-direction: column; justify-content: space-between; }
+  .day { background: var(--day); color: var(--day-ink); }
+  .night { background: var(--night); color: var(--night-ink); position: relative; overflow: hidden; }
+  .tag {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .day .tag { color: var(--muted-day); }
+  .night .tag { color: var(--muted-night); }
+  h1 {
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(44px, 7vw, 96px);
+    line-height: .95;
+    letter-spacing: -.02em;
+    margin: 6vh 0 3vh;
+  }
+  .day p.lede, .night p.lede { max-width: 30ch; font-size: 19px; }
+  .day p.lede { color: #3d362e; }
+  .night p.lede { color: #c9c6be; }
+  .night h1 { color: var(--accent); }
+  .stars span {
+    position: absolute; width: 2px; height: 2px; border-radius: 50%;
+    background: #fff; opacity: .5;
+  }
+  .clock { font-family: "IBM Plex Mono", monospace; font-size: 14px; }
+  .day .clock { color: var(--muted-day); }
+  .night .clock { color: var(--muted-night); }
+
+  /* sections */
+  main { max-width: 1080px; margin: 0 auto; padding: 0 6vw; }
+  section { padding: 96px 0 24px; }
+  h2 {
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(28px, 3.4vw, 40px);
+    letter-spacing: -.01em;
+    margin-bottom: 36px;
+  }
+  h2 em { color: var(--accent); font-style: italic; }
+
+  .work { list-style: none; border-top: 1px solid var(--line-night); }
+  .work li { border-bottom: 1px solid var(--line-night); }
+  .work a {
+    display: grid;
+    grid-template-columns: 210px 1fr auto;
+    gap: 24px;
+    align-items: baseline;
+    padding: 26px 0;
+    text-decoration: none;
+    transition: padding-left .25s ease;
+  }
+  .work a:hover, .work a:focus-visible { padding-left: 12px; outline: none; }
+  .work a:hover .name, .work a:focus-visible .name { color: var(--accent); }
+  .name { font-family: Fraunces, Georgia, serif; font-size: 24px; transition: color .2s; }
+  .desc { color: #b9b6ae; max-width: 52ch; }
+  .stack { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--muted-night); white-space: nowrap; }
+
+  .callout {
+    margin-top: 24px;
+    padding: 48px;
+    border: 1px solid var(--line-night);
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+  .callout p { color: #c9c6be; max-width: 46ch; }
+  .roles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .roles span {
+    font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
+    padding: 5px 10px; border: 1px solid #3a3f50; border-radius: 99px; color: #d6d3cb;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #1b1408;
+    font-weight: 500;
+    padding: 15px 24px;
+    border-radius: 3px;
+    text-decoration: none;
+    justify-self: start;
+    transition: transform .15s ease, background .15s;
+  }
+  .btn:hover { background: #f2b65a; transform: translateY(-1px); }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 80px 6vw 56px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--muted-night);
+  }
+  footer a { text-decoration: none; border-bottom: 1px solid #3a3f50; }
+  footer a:hover { color: var(--night-ink); }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .half { padding: 56px 24px 40px; }
+    h1 { margin: 32px 0 18px; }
+    main { padding: 0 24px; }
+    section { padding-top: 72px; }
+    .work a { grid-template-columns: 1fr; gap: 6px; padding: 22px 0; }
+    .callout { grid-template-columns: 1fr; padding: 28px; gap: 24px; }
+    footer { padding: 64px 24px 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="half day">
+    <span class="tag">By day</span>
+    <div>
+      <h1>Faith<br>Hope</h1>
+      <p class="lede">Pre-dentistry student. Lectures, labs, and a lot of anatomy flashcards.</p>
+    </div>
+    <span class="clock" id="dayclock">08:00 · class</span>
+  </div>
+  <div class="half night">
+    <div class="stars" aria-hidden="true" id="stars"></div>
+    <span class="tag">By night</span>
+    <div>
+      <h1>builds<br>things.</h1>
+      <p class="lede">Desktop overlays, offline voice typing, wearables on an ESP32, and a game I'd love help with.</p>
+    </div>
+    <span class="clock" id="nightclock">01:00 · shipping</span>
+  </div>
+</header>
+
+<main>
+  <section id="work">
+    <h2>Things I've <em>made</em></h2>
+    <ul class="work">
+      <li><a href="https://github.com/s-rakim/translate">
+        <span class="name">Live Translate</span>
+        <span class="desc">A see-through Windows overlay. You type in English, it types the translation straight into Word, Docs or a chat box.</span>
+        <span class="stack">Rust · Windows</span>
+      </a></li>
+      <li><a href="https://github.com/s-rakim/everything-everything">
+        <span class="name">VoiceType</span>
+        <span class="desc">Talk instead of typing, anywhere your cursor is. Recognition runs on your own machine, so no internet needed.</span>
+        <span class="stack">Python · Android</span>
+      </a></li>
+      <li><a href="https://github.com/s-rakim/hologram-vr-cam">
+        <span class="name">Hologram</span>
+        <span class="desc">Camera glasses that pass for normal Ray-Bans, and a head-tracked VR helmet inside an F1-style shell.</span>
+        <span class="stack">ESP32 · CAD</span>
+      </a></li>
+      <li><a href="https://github.com/s-rakim/web">
+        <span class="name">mpepe</span>
+        <span class="desc">A WhatsApp sales bot plus M-Pesa reconciliation for small shops in Kenya. Demo shop sells sneakers on Moi Avenue.</span>
+        <span class="stack">Rust · FastAPI · Next.js</span>
+      </a></li>
+      <li><a href="https://github.com/s-rakim/CINCH-">
+        <span class="name">Wellbeing</span>
+        <span class="desc">For home care teams: the week's shifts, clock in at the door, log each task, get the client's signature.</span>
+        <span class="stack">Capacitor · Android</span>
+      </a></li>
+      <li><a href="https://github.com/s-rakim/JJK-showdown">
+        <span class="name">JJK Showdown</span>
+        <span class="desc">A fan-made arena fighter. 51 characters, 9 modes, domain expansions. It's big, and it needs more hands.</span>
+        <span class="stack">Unity · C#</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section id="collab">
+    <h2>Want to make a <em>game</em>?</h2>
+    <div class="callout">
+      <div>
+        <p>I'm looking for people to build a video game with. No studio, no pitch deck. Just a small group that likes finishing things.</p>
+        <div class="roles">
+          <span>2D / 3D art</span><span>Animation</span><span>Sound</span><span>Unity</span><span>Game design</span>
+        </div>
+      </div>
+      <a class="btn" href="mailto:rakimmalcolm06@gmail.com?subject=Let's%20make%20a%20game">Email me</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Faith Hope · usually online after midnight</span>
+  <span><a href="https://github.com/s-rakim">github.com/s-rakim</a> &nbsp; <a href="mailto:rakimmalcolm06@gmail.com">rakimmalcolm06@gmail.com</a></span>
+</footer>
+
+<script>
+  // a few stars on the night side
+  (function () {
+    var box = document.getElementById('stars');
+    if (!box) return;
+    for (var i = 0; i < 40; i++) {
+      var s = document.createElement('span');
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.opacity = (0.15 + Math.random() * 0.5).toFixed(2);
+      box.appendChild(s);
+    }
+  })();
+</script>
+</body>
+</html>
