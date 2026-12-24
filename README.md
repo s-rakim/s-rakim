@@ -1,8 +1,8 @@
-### Hey, I'm Faith Hope
+### Hey, I'm Malcolm Opondo 
 
 <img src="snake.svg" alt="A green snake eating its way across a contribution graph" width="100%">
 
-Pre-dentistry student during the day. After dark I build software, mostly small tools that save me time and then turn out to be useful to other people too.
+student during the day. After dark I build software, mostly small tools that save me time and then turn out to be useful to other people too.
 
 I like getting things to run in odd places: an overlay that sits on top of Word, an ESP32 tucked inside a pair of glasses, a WhatsApp bot that does a shop's bookkeeping.
 
